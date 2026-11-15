@@ -164,7 +164,7 @@ confidence.
     elif choice == "3":
         while True:
             print("\n----------- PARTICIPANTS -----------")
-            print("Sorry! we are working on this option! :)")
+            print("Not Available Right Now. Please check back later! ")
             print("0. Exit")
 
             option = input("\nEnter your choice: ")
@@ -177,7 +177,11 @@ confidence.
     elif choice == "4":
         while True:
             print("\n----------- DX TEAM -----------")
-            print("Sorry! we are working on this option! :)")
+            print('''
+President        - Ramansh
+Vice President 1 - Manavdeep
+Vice President 2 - Saksham
+Secretary        - Hemendra''')
             print("0. Exit")
 
             option = input("\nEnter your choice: ")
