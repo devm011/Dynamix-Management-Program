@@ -37,7 +37,7 @@ Dynamix is not just about computers and competitions. It helps
 students build logical thinking, creativity, teamwork and
 confidence.
 
-============================================================
+
           CURIOSITY  |  CREATIVITY  |  INNOVATION
-============================================================
+
 
